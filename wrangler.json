@@ -3,7 +3,7 @@
   "main": "worker.js",
   "compatibility_date": "2026-08-12",
   "vars": {
-    "SERVER": "mcgraw-headline.tun.ply.gg:56786"
+    "SERVER": "nl1.nodaroo.fun:26340"
   },
   "durable_objects": {
     "bindings": [
